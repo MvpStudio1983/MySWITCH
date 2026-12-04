@@ -1,0 +1,1 @@
+Add original English Google Play screenshots here as screen-01.webp through screen-08.webp, or use PNG/JPG and update gallery markup. No screenshots were retrieved. The site currently links to the English Play listing.
