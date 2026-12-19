@@ -2,3 +2,16 @@
 main,header,footer{max-width:1280px}body{background:radial-gradient(ellipse at 85% 12%,#25342b 0,transparent 37%),#101519}.hero{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:40px;padding:38px 0 30px;margin:20px 0 35px}.hero h1{font-size:clamp(36px,4.6vw,67px)}.hero h2{font-size:clamp(22px,2.4vw,32px)}.hero-visual,.gallery figure{margin:0}.hero-visual img,.gallery img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #485b44;box-shadow:0 12px 35px #0005}.hero-visual figcaption,.gallery figcaption{font-size:14px;color:#b9c9b9;padding:10px 0}.platforms{color:#c3f52d;font-size:15px}.store-buttons{display:flex;flex-wrap:wrap;gap:10px}.store-buttons .button{margin:0}.button.secondary{color:#c3f52d;background:#1b242a;border:1px solid #c3f52d}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.grid li:hover,.gallery a:hover img{border-color:#c3f52d}.grid{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}@media(max-width:850px){.hero{grid-template-columns:1fr;gap:22px;padding-top:12px}.gallery{grid-template-columns:1fr}main,header,footer{padding:18px}}
 /* Responsive layout: prevent intrinsic image sizes from expanding grid tracks. */
 main,header,footer{width:100%;max-width:1280px;margin-inline:auto}main,section,.hero-copy,.hero-visual,.gallery,.gallery figure,.grid li{min-width:0;max-width:100%}.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px)}img{display:block;max-width:100%;height:auto}.hero-visual a,.gallery figure a{display:block;min-width:0;max-width:100%}.hero-visual img,.gallery img{width:100%;height:auto;object-fit:contain}.hero h1,.hero h2,figcaption,p,li{overflow-wrap:anywhere}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.store-buttons{max-width:100%}.store-buttons .button{max-width:100%;white-space:normal;text-align:center}nav{max-width:100%;min-width:0}@media(max-width:850px){.hero,.gallery{grid-template-columns:minmax(0,1fr)}.hero{gap:20px}.hero h1{font-size:clamp(32px,7vw,52px)}}
+
+.compare-link { margin: 12px 0 0; }
+.edition-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 16px;
+  margin: 16px 0 22px;
+}
+.edition-comparison > div { padding: 14px; border: 1px solid #485b44; border-radius: 10px; }
+.edition-comparison dt { color: #c3f52d; font-weight: 800; }
+.edition-comparison dd { color: #c8d1d6; margin: 5px 0 0; }
+.platform-guides { padding-inline-start: 1.25em; }
+.control-key { display: inline-block; min-width: 2em; text-align: center; font-weight: 800; }
