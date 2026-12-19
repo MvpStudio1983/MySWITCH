@@ -23,3 +23,73 @@ main,header,footer{width:100%;max-width:1280px;margin-inline:auto}main,section,.
   border-radius: 12px;
   background: #101519;
 }
+
+.store-buttons {
+  align-items: center;
+  gap: .875rem;
+}
+
+.store-badge {
+  flex: none;
+  border-radius: .4rem;
+  text-decoration: none;
+}
+
+.store-badge--microsoft {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 3.5rem;
+  max-width: 100%;
+  padding: .35rem .7rem;
+  border: 1px solid #676767;
+  background: #202020;
+  color: #fff;
+  font: 600 1.25rem/1.1 "Segoe UI", system-ui, sans-serif;
+}
+
+.store-badge--microsoft:hover {
+  background: #303030;
+}
+
+.store-badge--microsoft small {
+  display: block;
+  margin-bottom: .12rem;
+  font-size: .75rem;
+  font-weight: 400;
+}
+
+.store-badge .store-badge__icon {
+  display: block;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 0;
+}
+
+.store-badge--play {
+  position: relative;
+  display: block;
+  width: min(11.8rem, 100%);
+  aspect-ratio: 646 / 192;
+  overflow: hidden;
+}
+
+.store-badge .store-badge__art {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  transform: translate(-50%, -50%);
+}
+
+/* These official exports have a wider transparent margin around the badge. */
+.store-badge--play-padded .store-badge__art {
+  width: 114.54%;
+}
