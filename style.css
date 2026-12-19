@@ -15,3 +15,11 @@ main,header,footer{width:100%;max-width:1280px;margin-inline:auto}main,section,.
 .edition-comparison dd { color: #c8d1d6; margin: 5px 0 0; }
 .platform-guides { padding-inline-start: 1.25em; }
 .control-key { display: inline-block; min-width: 2em; text-align: center; font-weight: 800; }
+.setup-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #485b44;
+  border-radius: 12px;
+  background: #101519;
+}
